@@ -1,28 +1,28 @@
 'use strict';
 const games = {
   hell: {
-    title: 'Hell Inc.', meta: 'PC · INCREMENTAL / SIMULACIÓN', image: 'assets/hell.svg',
-    description: 'Bienvenido a tu nuevo empleo en el infierno. Ponte en los zapatos de Infernando y descubre una oficina donde los turnos, las mejoras y las donas tienen un significado muy particular. Una simulación incremental en primera persona con humor negro corporativo.',
-    tags: ['Oficina infernal', 'Humor negro', 'Progresión incremental'],
-    note: 'Proyecto en desarrollo para PC. El concepto inicial se centra en Gula. Arte conceptual; no representa una captura del juego. Sin fecha de lanzamiento anunciada.'
+    title: 'Hell Inc.', meta: 'PC · INCREMENTAL / SIMULATION', image: 'assets/hell.svg',
+    description: 'Welcome to your new job in hell. Step into the shoes of Infernando and discover an office where shifts, upgrades, and donuts take on a whole new meaning. A first-person incremental simulation with dark corporate humor.',
+    tags: ['Hellish office', 'Dark humor', 'Incremental progression'],
+    note: 'In development for PC. The initial concept focuses on Gluttony. Concept art, not a gameplay screenshot. No release date announced.'
   },
   dev: {
-    title: 'Dev Inc.', meta: 'PC · INCREMENTAL DE PROGRAMACIÓN', image: 'assets/dev.svg',
-    description: 'Tu carrera empieza con una línea. Escribe, mejora tu equipo, automatiza con scripts y cambia de empresa para llegar más lejos. Un incremental que convierte un IDE en tu espacio de juego, sin necesitar conocimientos de programación.',
-    tags: ['Interfaz de IDE', 'Automatización', 'Progresión profesional'],
-    note: 'Proyecto en desarrollo para PC. El diseño y sus sistemas siguen en elaboración. Arte conceptual; no representa una captura del juego. Sin fecha de lanzamiento anunciada.'
+    title: 'Dev Inc.', meta: 'PC · CODING INCREMENTAL', image: 'assets/dev.svg',
+    description: 'Your career starts with a single line. Write code, upgrade your equipment, automate with scripts, and move between companies to reach new heights. An incremental game that turns an IDE into your playground. No coding knowledge required.',
+    tags: ['IDE interface', 'Automation', 'Career progression'],
+    note: 'In development for PC. The design and systems are still taking shape. Concept art, not a gameplay screenshot. No release date announced.'
   },
   universe: {
-    title: 'Destroy the Universe', meta: 'PC · CLICKER / CIENCIA FICCIÓN', image: 'assets/universe.svg',
-    description: 'El villano ya ganó. Ahora le queda cumplir una promesa: destruir el universo, átomo a átomo. Aumenta tu producción, viaja en el tiempo y descubre hasta dónde te lleva una obsesión en este incremental de ciencia ficción con dirección de cómic.',
-    tags: ['Escala cósmica', 'Viajes temporales', 'Narrativa de villano'],
-    note: 'Proyecto en desarrollo para PC. Arte conceptual; no representa una captura del juego. Sin fecha de lanzamiento anunciada.'
+    title: 'Destroy the Universe', meta: 'PC · CLICKER / SCI-FI', image: 'assets/universe.svg',
+    description: 'The villain has already won. All that remains is a promise: destroy the universe, atom by atom. Increase your output, travel through time, and discover how far an obsession can take you in this sci-fi incremental with a comic-book art direction.',
+    tags: ['Cosmic scale', 'Time travel', 'A villain’s story'],
+    note: 'In development for PC. Concept art, not a gameplay screenshot. No release date announced.'
   },
   prisma: {
-    title: 'Prisma', meta: 'MÓVIL · PUZLE / MATCH-3', image: 'assets/prisma.svg',
-    description: 'Un intercambio puede cambiarlo todo. Combina figuras, crea especiales y encadena cascadas para superar cada objetivo. Entre niveles, elige mejoras y explora sus sinergias en una campaña de ocho mundos y 24 niveles.',
-    tags: ['Cascadas y especiales', 'Mejoras combinables', 'Formato vertical'],
-    note: 'Prototipo jugable según la documentación del estudio. Prisma es un nombre provisional. Arte conceptual; no representa una captura del juego. Sin fecha de lanzamiento anunciada.'
+    title: 'Prisma', meta: 'MOBILE · PUZZLE / MATCH-3', image: 'assets/prisma.svg',
+    description: 'One swap can change everything. Match shapes, create special pieces, and chain cascades to reach each goal. Between levels, choose upgrades and explore their synergies across a campaign of eight worlds and 24 levels.',
+    tags: ['Cascades and specials', 'Upgrade synergies', 'Portrait layout'],
+    note: 'Playable prototype, according to studio documentation. Prisma is a working title. Concept art, not a gameplay screenshot. No release date announced.'
   }
 };
 const gameDialog = document.querySelector('#game-dialog');
@@ -40,7 +40,7 @@ document.querySelectorAll('[data-game]').forEach(button => {
     document.querySelector('#dialog-description').textContent = game.description;
     document.querySelector('#dialog-note').textContent = game.note;
     document.querySelector('#dialog-image').src = game.image;
-    document.querySelector('#dialog-image').alt = 'Ilustración conceptual de ' + game.title;
+    document.querySelector('#dialog-image').alt = 'Concept illustration of ' + game.title;
     document.querySelector('#dialog-tags').replaceChildren(...game.tags.map(text => {
       const tag = document.createElement('span');
       tag.textContent = text;
