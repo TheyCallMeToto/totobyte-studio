@@ -1,7 +1,7 @@
 'use strict';
 const games = {
   hell: {
-    title: 'Hell Inc.', meta: 'PC · INCREMENTAL / SIMULATION', image: 'assets/hell.svg',
+    title: 'Hell Inc.', meta: 'PC · INCREMENTAL / SIMULATION', image: 'assets/hell.svg?v=english-1',
     description: 'Welcome to your new job in hell. Step into the shoes of Infernando and discover an office where shifts, upgrades, and donuts take on a whole new meaning. A first-person incremental simulation with dark corporate humor.',
     tags: ['Hellish office', 'Dark humor', 'Incremental progression'],
     note: 'In development for PC. The initial concept focuses on Gluttony. Concept art, not a gameplay screenshot. No release date announced.'
